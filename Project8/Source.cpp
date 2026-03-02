@@ -114,7 +114,7 @@ public:
 			m_size = newSize;
 		}
 	}
-	void resize(int newSize, const T& val) {
+	void resize(int newSize, const T& value) {
 		if (newSize == m_size) return;
 		if (newSize < 0) {
 			throw std::invalid_argument("negative size");
@@ -127,7 +127,7 @@ public:
 				reserve(newSize);
 			}
 			for (int i = m_size; i < newSize; i++) {
-				m_data[i] = val;
+				m_data[i] = value;
 			}
 			m_size = newSize;
 		}
