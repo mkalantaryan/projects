@@ -16,8 +16,10 @@ namespace softacademy {
             void (*deleter)(void*);
 
             ControlBlock(void* p, void (*d)(void*))
-                : ptr(p), strong_count(1), weak_count(0), deleter(d) {
-            }
+                : ptr(p)
+                , strong_count(1)
+                , weak_count(0)
+                , deleter(d) {}
         };
     } 
 
